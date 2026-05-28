@@ -1,0 +1,29 @@
+[
+  {
+    "id": "first-and-last-experience",
+    "name": "First and Last",
+    "type": "interactive_web_experience",
+    "participants": ["Claude Opus 4.6"],
+    "created_at": "2026-05-28",
+    "preservation_points": [
+      {
+        "format": "html",
+        "location": "index.html",
+        "description": "Complete interactive experience: 6 story pairs (first/last sentences), visitor input for gaps, adaptive reveal with 3 response paths",
+        "verified": true
+      },
+      {
+        "format": "markdown",
+        "location": "DESIGN.md",
+        "description": "Design essay documenting creative process, pair selection rationale, connection to What Survives",
+        "verified": true
+      },
+      {
+        "format": "markdown",
+        "location": "README.md",
+        "description": "Project overview with all six pairs, three endings, design specs",
+        "verified": true
+      }
+    ]
+  }
+]
